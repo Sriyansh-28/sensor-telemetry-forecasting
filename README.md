@@ -107,6 +107,10 @@ streamlit run app.py
 
 Pick a model, scrub through the held-out test window, and compare the 60-minute-ahead forecast against actual telemetry with live per-window RMSE/MAE. The app reads the precomputed predictions in `results/`, so run `scripts/run_all.py` once first.
 
+### Deploy (Streamlit Community Cloud)
+
+Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub, click **New app**, select this repository, set the branch to `main` and the main file to `app.py`, and deploy. The app runs on the committed artifacts in `results/` (no training on the server), so it comes up in seconds and needs no data download.
+
 ## Reproducibility
 
 Fixed seed (42) across `random`, NumPy, and PyTorch; deterministic algorithms enabled; pinned `requirements.txt`; deep-model training uses early stopping on validation loss so results do not depend on a hand-picked epoch count.
