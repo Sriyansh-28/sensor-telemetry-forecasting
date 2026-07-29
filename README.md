@@ -1,5 +1,7 @@
 # Sensor Telemetry Forecasting
 
+**[▶ Live demo](https://sensor-telemetry-forecasting-bysri.streamlit.app/)** — scrub the held-out test window and compare each model's 60-minute-ahead forecast against actual telemetry.
+
 Forecasting machine/environmental **sensor telemetry 60 minutes ahead** from multivariate historical readings — the kind of predictive signal an operations or condition-monitoring system would track. The project deliberately pits **classical baselines against deep learning on an identical, leakage-free test set** and reports the honest winner.
 
 **Headline finding:** a Temporal Convolutional Network wins, but only marginally over ARIMA — and an LSTM roughly ties ARIMA. On this spiky signal a well-chosen classical model is competitive with deep learning, and that is reported rather than tuned away.
