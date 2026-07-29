@@ -1,7 +1,7 @@
-numpy==1.26.4
-pandas==2.2.2
-scikit-learn==1.4.2
-matplotlib==3.8.4
-statsmodels==0.14.2
-torch==2.2.2
-streamlit==1.35.0
+# Lightweight runtime for the Streamlit demo (app.py reads precomputed results/).
+# Loose pins so wheels resolve on any recent Python (incl. Streamlit Cloud's 3.13).
+# For reproducing the models from scratch, use requirements-train.txt instead.
+streamlit>=1.35
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8

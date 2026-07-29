@@ -79,11 +79,15 @@ results/           metrics.csv, predictions, plots
 
 ## Setup
 
+To reproduce the models end to end (Python 3.11 recommended):
+
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-train.txt
 ```
 
 Torch is CPU-only here; the full pipeline runs on a laptop in a few minutes.
+
+The lightweight `requirements.txt` (streamlit + numpy/pandas/matplotlib) is only what the demo app needs — it reads the precomputed `results/`, so it installs in seconds and is what the hosted Streamlit deploy uses.
 
 ## Run
 
@@ -113,4 +117,4 @@ Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub, click *
 
 ## Reproducibility
 
-Fixed seed (42) across `random`, NumPy, and PyTorch; deterministic algorithms enabled; pinned `requirements.txt`; deep-model training uses early stopping on validation loss so results do not depend on a hand-picked epoch count.
+Fixed seed (42) across `random`, NumPy, and PyTorch; deterministic algorithms enabled; exactly-pinned `requirements-train.txt`; deep-model training uses early stopping on validation loss so results do not depend on a hand-picked epoch count.
